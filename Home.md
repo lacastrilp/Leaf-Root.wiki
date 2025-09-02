@@ -6,4 +6,4 @@ Equipo:
 - Alejandro Arteaga
 
 
-El contenido del entregable + las reglas y guia de estilos de programación están disponibles [aquí]()
+El contenido del entregable + las reglas y guia de estilos de programación están disponibles [aquí](https://github.com/lacastrilp/ArquitecturaDeSoftware/wiki/Entregable-1)
