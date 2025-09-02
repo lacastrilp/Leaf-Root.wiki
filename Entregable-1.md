@@ -63,6 +63,7 @@ El proyecto consiste en diseñar, desarrollar y lanzar una plataforma digital de
 <img width="300" height="350" alt="Diagrama de clases Leaf & Root" src="https://github.com/user-attachments/assets/1d1400f3-33f0-455b-9cdb-190a5482dcb1"/>
 
 ## Diagrama de Arquitectura
+
 <img width="400" height="250" alt="Diagrama de arquitectura Leaf & Root" src="https://github.com/user-attachments/assets/405f2ad1-8e83-4deb-af04-40efe3a3ccb7" />
 
 ## Guía de estilo de programación
