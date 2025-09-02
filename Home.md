@@ -1,1 +1,9 @@
-Hola, bienvenidos a la wiki del proyecto de Arquitectura de Software Leaf & Root!
+Hola! Bienvenidos a la wiki de nuestro proyecto de Arquitectura de Software **Leaf & Root**!
+
+Equipo:
+- Alejandro Castrillón
+- Camila Vélez
+- Alejandro Arteaga
+
+
+El contenido del entregable + las reglas y guia de estilos de programación están disponibles [aquí]()
