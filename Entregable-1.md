@@ -76,12 +76,10 @@ El proyecto consiste en diseñar, desarrollar y lanzar una plataforma digital de
 - **Constantes** → `MAYUSCULAS_CON_GUIONES_BAJOS`  
 - Usa nombres descriptivos y claros; evita abreviaciones innecesarias.  
 
-### Importaciones  
-Orden obligatorio:  
-1. **Módulos estándar** (`os`, `datetime`, etc.)  
-2. **Módulos de terceros** (`django`, `requests`, etc.)  
-3. **Módulos locales** (archivos propios del proyecto)  
-
+### Importaciones    
+> 1.**Módulos estándar** (`os`, `datetime`, etc.)  
+> 2. **Módulos de terceros** (`django`, `requests`, etc.)  
+> 3. **Módulos locales** (archivos propios del proyecto)  
 
 2. Reglas de Programación  
 
