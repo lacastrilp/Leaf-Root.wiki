@@ -1,5 +1,5 @@
 ## Logo 
-
+<img width="300" height="300" alt="Logo Leaf & Root" src="https://github.com/user-attachments/assets/115b5d4a-c6a6-4930-94ce-dcffeec9c050" />
 ## Modelo Verbal
 
 **LEAF & ROOT** es una tienda online especializada en productos de origen vegetal, con un enfoque en opciones veganas y vegetarianas. La plataforma busca fomentar un estilo de vida saludable, ético y sostenible, ofreciendo a los usuarios la posibilidad de identificar de forma clara si cada producto es vegano o vegetariano, y brindando información transparente sobre sus beneficios nutricionales y ambientales.
