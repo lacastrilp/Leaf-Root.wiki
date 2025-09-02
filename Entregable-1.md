@@ -62,6 +62,7 @@ El proyecto consiste en diseñar, desarrollar y lanzar una plataforma digital de
 
 ## Diagrama de Arquitectura
 
+
 ## Guía de estilo de programación
 
 ## Reglas de programación
