@@ -16,6 +16,7 @@
 ![Imagen de WhatsApp 2025-11-23 a las 17 20 11_1ebff445](https://github.com/user-attachments/assets/cd5112f4-dc47-465e-9e79-48c113595582)
 
 # Análisis de usabilidad
+- Le pedimos a dos amigas que realizaran diferentes acciones dentro de la pagina y estos son algunos datos de su uso (ambos casos de uso fueron en celular)
 
 | Acción | Comentario | Posible Mejora | Implementación de la mejora? |
 |--------|----------------------|----------------------|-----------------------------|
