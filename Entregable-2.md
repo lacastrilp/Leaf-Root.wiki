@@ -17,11 +17,11 @@
 
 # Análisis de usabilidad
 
-| Action | Comment/Observation | Possible improvement | Improvement implementation |
+| Acción | Comentario | Posible Mejora | Implementación de la mejora? |
 |--------|----------------------|----------------------|-----------------------------|
-| Buscar un producto y aplicar filtros en el catálogo | La navegación es fluida, los filtros funcionan bien y la barra de búsqueda responde correctamente; es sencillo entrar al detalle del producto y ver su información | La vista de detalle podría mostrar la información más distribuida visualmente (nutriscore, etiquetas, valores nutricionales) | Yes |
-| Agregar y eliminar un producto del carrito de compras | Es fácil agregar productos desde el catálogo o el detalle, y retirarlos desde el carrito; la retroalimentación visual es clara | Sería útil permitir actualizar la cantidad directamente desde el catálogo sin entrar al carrito | Yes |
-| Agregar o quitar productos de la lista de deseos (wishlist) | Es fácil de usar desde el detalle del producto; el icono de favoritos es intuitivo y está bien posicionado | Permitir añadir/quitar desde el listado general de productos para reducir clics | Some |
-| Realizar una compra (checkout) y generar una orden | El flujo es claro: revisar carrito → seleccionar método de pago → confirmar. La interfaz guía bien al usuario | Mostrar una vista previa de factura antes de confirmar, o permitir editar dirección y pago en la misma pantalla | Some |
+| Buscar un producto y aplicar filtros en el catálogo | La navegación es fluida, los filtros funcionan bien y la barra de búsqueda responde correctamente; es sencillo entrar al detalle del producto y ver su información | La vista de detalle podría mostrar la información más distribuida visualmente (nutriscore, etiquetas, valores nutricionales) | Si |
+| Agregar y eliminar un producto del carrito de compras | Es fácil agregar productos desde el catálogo o el detalle, y retirarlos desde el carrito; la retroalimentación visual es clara | Sería útil permitir actualizar la cantidad directamente desde el catálogo sin entrar al carrito | Si |
+| Agregar o quitar productos de la lista de deseos (wishlist) | Es fácil de usar desde el detalle del producto; el icono de favoritos es intuitivo y está bien posicionado | Permitir añadir/quitar desde el listado general de productos para reducir clics | Algo |
+| Realizar una compra (checkout) y generar una orden | El flujo es claro: revisar carrito → seleccionar método de pago → confirmar. La interfaz guía bien al usuario | Mostrar una vista previa de factura antes de confirmar, o permitir editar dirección y pago en la misma pantalla | Algo |
 | Consultar una receta vegetariana (API externa TheMealDB) | La función es clara, el botón es accesible y el contenido es fácil de leer; buena integración visual | Las instrucciones podrían destacarse más, usar layout más atractivo o permitir guardar recetas favoritas | No |
 
