@@ -1,3 +1,4 @@
+El dominio utilizado para la aplicacion es https://cosmetic-s-lac.shop/en/store/catalogo/
 
 *A continuación se presenta el diagrama de clases y arquitectura actualizado del proyecto **Leaf & Root**, completamente alineado con el código final del sistema.*
 
